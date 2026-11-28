@@ -103,16 +103,9 @@ The current prototype includes:
 
 **Developed as a B.Tech Computer Science and Engineering Capstone Project**
 
-- Jayashree R
 - Shruti Singh
-
-
-**Project Guide:** Prof. B. Kamaladharan
-
-**Institution:** Garden City University, Bengaluru
-
-**Academic Year:** 2026–2027
-
+- Jayashree R
+  
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository and follow its development.
