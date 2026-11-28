@@ -103,10 +103,9 @@ The current prototype includes:
 
 **Developed as a B.Tech Computer Science and Engineering Capstone Project**
 
-- Chennam Shetty Deekshitha Deesha
 - Jayashree R
 - Shruti Singh
-- Sagar Khathi K
+
 
 **Project Guide:** Prof. B. Kamaladharan
 
