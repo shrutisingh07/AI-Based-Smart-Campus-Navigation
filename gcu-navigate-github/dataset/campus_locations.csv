@@ -1,0 +1,76 @@
+Location_ID,Signboard_No,Location_Name,Category,Subcategory,Building_Block,Floor,Room_Number,Latitude,Longitude,Coordinate_Source,Coordinate_Status,Notes
+GCU001,13,Auditorium,Auditorium,Auditorium,,,,13.02468,77.7069,User GPS,Provided,Signboard #13
+GCU002,12,Open Air Auditorium,Auditorium,Open-air venue,,,,13.02469,77.7069,User GPS,Provided,Signboard #12
+GCU003,15,Coursera Laboratory,Laboratory,Training Lab,,,,13.02478,77.70685,User GPS,Provided,Signboard #15
+GCU004,,Computer Science Department,Academic Department,Computer Science,,,,13.02481,77.70673,User GPS,Verify shared pin,Same coordinate as girls washroom supplied
+GCU005,,Girls Washroom - Computer Science Area,Restroom,Girls Washroom,,,,13.02481,77.70673,User GPS,Verify shared pin,Same coordinate as Computer Science Department
+GCU006,,Career Guide & Placement Office - Engineering,Administrative,Career Guidance / Placement,Engineering Department,,,13.02481,77.70684,User GPS,Provided,
+GCU007,,Gents Washroom - Campus,Restroom,Gents Washroom,,,,13.02484,77.70721,User GPS,Provided,
+GCU008,16,Crystal Block,Building,Academic Block,Crystal Block,,,13.02485,77.70678,User GPS,Provided,Signboard #16
+GCU009,,Department of Life Science,Academic Department,Life Science,,,,13.02485,77.7074,User GPS,Provided,
+GCU010,,IT Department,Academic Department,Information Technology,,,,13.02496,77.70697,User GPS,Provided,
+GCU011,21,ATM & Federal Bank Branch,Financial,ATM / Bank,,,,13.02496,77.70731,User GPS,Verify pin,Signboard #21; same coordinates as Garden Glam in supplied data
+GCU012,20,Garden Glam,Campus Facility,Garden Glam,,,,13.02496,77.70731,User GPS,Provided,Signboard #20
+GCU013,,Department of Physical Education,Academic Department,Physical Education,,,,13.02505,77.70655,User GPS,Provided,
+GCU014,,Chemistry Laboratory,Laboratory,Chemistry Lab,PG Block,4th floor,,13.02507,77.70757,User GPS,Provided,
+GCU015,6,Office of the Controller of Examination,Administrative,Examination Office,,,,13.02511,77.70752,User GPS,Provided,Signboard #6
+GCU016,,West Block - Girls & Boys Washroom,Restroom,Girls and Boys Washrooms,West Block,,,13.02512,77.70627,User GPS,Provided,One coordinate supplied for both
+GCU017,25,West Block,Building,Academic Block,West Block,,,13.02513,77.70604,User GPS,Provided,Signboard #25
+GCU018,18,Futsal Ground,Sports,Futsal Ground,,,,13.02515,77.7064,User GPS,Provided,Signboard #18
+GCU019,,BHM - Boys Washroom,Restroom,Boys Washroom,BHM Block,4th floor,531-535,13.02516,77.70742,User GPS,Provided,
+GCU020,23,Fashion Design Laboratory,Laboratory,Fashion Design Lab,,1st floor,,13.02516,77.70773,User GPS,Provided,"Signboard #23; user says Department of Fashion, 1st floor"
+GCU021,,Girls Washroom - Campus,Restroom,Girls Washroom,,,,13.02518,77.70677,User GPS,Provided,
+GCU022,,Library,Academic,Library,,,,13.02518,77.7071,User GPS,Verify identity,May be the signboard's Reference Library; confirm before merging
+GCU023,1,Front Office,Administrative,Reception,,,,13.02524,77.70734,User GPS,Provided,Signboard #1
+GCU024,41,Incubation Centre,Innovation / Research,Incubation Centre,,,,13.02527,77.7076,User GPS,Provided,Signboard #41
+GCU025,,Central Research Laboratory,Research / Laboratory,Central Research Lab,,,,13.0253,77.70735,User GPS,Provided,
+GCU026,,West Block - 2nd Floor,Building / Floor,Floor waypoint,West Block,2nd floor,,13.02531,77.70605,User GPS,Clarify label,Coordinate supplied but no specific facility name
+GCU027,22,Basketball Court,Sports,Basketball Court,,,,13.02531,77.70609,User GPS,Provided,Signboard #22
+GCU028,,Biotechnology Laboratory,Laboratory,Biotechnology Lab,PG Block,1st floor,,13.02531,77.70742,User GPS,Provided,
+GCU029,,Girls & Boys Washroom - Campus,Restroom,Girls and Boys Washrooms,,,,13.02536,77.70752,User GPS,Verify entrances,One coordinate supplied for both
+GCU030,,Exercise Laboratory,Laboratory,Exercise Lab,West Block,4th floor,,13.02537,77.70581,User GPS,Provided,
+GCU031,,Genetics Laboratory (UG),Laboratory,Genetics Lab,PG Block,3rd floor,,13.02537,77.70738,User GPS,Provided,
+GCU032,,GCU Incubation Centre Testing Laboratory,Laboratory,Testing Laboratory,Incubation Centre,2nd floor,232,13.02539,77.707,User GPS,Provided,Room 232
+GCU033,,Commerce Department,Academic Department,Commerce,West Block,,,13.02542,77.70607,User GPS,Provided,
+GCU034,,Infirmary / Girls Washroom,Health / Restroom,Infirmary and Girls Washroom,,,,13.02547,77.70738,User GPS,Verify shared pin,Confirm whether one or two separate facilities
+GCU035,,NCC & NSS Office,Administrative,NCC / NSS Office,PG Block,2nd floor,,13.02547,77.70738,User GPS,Verify shared pin,Combined point supplied by user; separate unit rows above retained for signboard IDs
+GCU036,39,NCC Unit Office,Administrative,NCC Office,PG Block,2nd floor,,13.02547,77.70738,User GPS,Verify shared pin,Signboard #39; user supplied combined NCC & NSS location
+GCU037,38,NSS Unit Office,Administrative,NSS Office,PG Block,2nd floor,,13.02547,77.70738,User GPS,Verify shared pin,Signboard #38; user supplied combined NCC & NSS location
+GCU038,,BHM - Boys Washroom,Restroom,Boys Washroom,BHM Block,2nd floor,331-335,13.02557,77.70695,User GPS,Provided,
+GCU039,,Green House,Campus Facility,Green House,Green House,,,13.02558,77.70689,User GPS,Provided,Additional user-listed location
+GCU040,,BHM - Girls Washroom,Restroom,Girls Washroom,BHM Block,3rd floor,431-435,13.02558,77.70695,User GPS,Provided,
+GCU041,26,Campus Hostel - A,Accommodation,Hostel,Campus Hostel - A,,,13.02563,77.70634,User GPS,Verify building,Signboard #26; user called it Hostel
+GCU042,35,BHM Block,Building,Hotel Management Block,BHM Block,Ground floor,,13.02563,77.70702,User GPS,Provided,Signboard #35
+GCU043,,BHM - Girls Washroom,Restroom,Girls Washroom,BHM Block,1st floor,,13.02564,77.70696,User GPS,Provided,
+GCU044,28,Food Court,Food / Dining,Food Court,,,,13.02568,77.70637,User GPS,Provided,Signboard #28
+GCU045,,Yellow House,Campus Facility,Yellow House,Yellow House,,,13.02568,77.70637,User GPS,Verify pin,Same coordinates as Food Court in supplied data
+GCU046,32,PG Block,Building,Academic Block,PG Block,,,13.02574,77.70663,User GPS,Provided,Signboard #32
+GCU047,2,Office of the Registrar,Administrative,Registrar Office,,,,,,Campus signboard,Coordinate pending,Signboard #2
+GCU048,3,Life Sciences R & D Laboratory,Laboratory,Research Laboratory,,,,,,Campus signboard,Coordinate pending,Signboard #3
+GCU049,4,Placement Directorate,Administrative,Placement Office,,,,,,Campus signboard,Coordinate pending,Signboard #4
+GCU050,5,IQAC Office,Administrative,Quality Assurance,,,,,,Campus signboard,Coordinate pending,Signboard #5
+GCU051,7,Physiotherapy Laboratory,Laboratory,Physiotherapy Lab,,,,,,Campus signboard,Coordinate pending,Signboard #7
+GCU052,8,UG Block,Building,Academic Block,UG Block,,,,,Campus signboard,Coordinate pending,Signboard #8
+GCU053,9,Office of the Vice Chancellor,Administrative,Vice Chancellor Office,,,,,,Campus signboard,Coordinate pending,Signboard #9
+GCU054,10,The Chancellor's Boardroom,Administrative,Boardroom,,,,,,Campus signboard,Coordinate pending,Signboard #10
+GCU055,11,Industry Institute Partnership Cell,Administrative,Partnership Cell,,,,,,Campus signboard,Coordinate pending,Signboard #11
+GCU056,14,Reference Library,Academic,Library,,,,,,Campus signboard,Coordinate pending,Signboard #14; user also supplied a separate 'Library' pin—confirm if same place
+GCU057,17,Media Laboratory,Laboratory,Media Lab,,,,,,Campus signboard,Coordinate pending,Signboard #17
+GCU058,19,Evaluation Centre,Administrative,Evaluation Centre,,,,,,Campus signboard,Coordinate pending,Signboard #19
+GCU059,24,CCIMF,Campus Facility,CCIMF,,,,,,Campus signboard,Coordinate pending,Signboard #24; spelling copied from photo
+GCU060,27,Campus Hostel - B,Accommodation,Hostel,Campus Hostel - B,,,,,Campus signboard,Coordinate pending,Signboard #27
+GCU061,29,Dining Hall,Food / Dining,Dining Hall,,,,,,Campus signboard,Coordinate pending,Signboard #29
+GCU062,30,Basic Training Restaurant,Food / Dining,Restaurant,,,,,,Campus signboard,Coordinate pending,Signboard #30
+GCU063,31,Badminton Court & Innovation Centre,Sports / Innovation,Badminton / Innovation,,,,,,Campus signboard,Coordinate pending,Signboard #31; signboard combines the names
+GCU064,33,Advanced Training Restaurant,Food / Dining,Restaurant,,,,,,Campus signboard,Coordinate pending,Signboard #33
+GCU065,34,Culinary Laboratory,Laboratory,Culinary Lab,,,,,,Campus signboard,Coordinate pending,Signboard #34
+GCU066,36,Computer Laboratory,Laboratory,Computer Lab,,,,,,Campus signboard,Coordinate pending,Signboard #36
+GCU067,37,Media Seminar Hall,Academic / Event,Seminar Hall,,,,,,Campus signboard,Coordinate pending,Signboard #37
+GCU068,40,Universitel,Campus Facility,Universitel,,,,,,Campus signboard,Coordinate pending,Signboard #40; verify official spelling
+GCU069,42,Directorate Research,Research / Administrative,Research Directorate,,,,,,Campus signboard,Coordinate pending,Signboard #42
+GCU070,43,Sports Ground,Sports,Sports Ground,,,,,,Campus signboard,Coordinate pending,Signboard #43
+GCU071,44,Parking Area,Transport,Parking,,,,,,Campus signboard,Coordinate pending,Signboard #44
+GCU072,45,Gym,Sports / Fitness,Gym,,,,,,Campus signboard,Coordinate pending,Signboard #45
+GCU073,46,Cricket Ground,Sports,Cricket Ground,,,,,,Campus signboard,Coordinate pending,Signboard #46
+GCU074,47,Volleyball Court,Sports,Volleyball Court,,,,,,Campus signboard,Coordinate pending,Signboard #47
+GCU075,48,Physiocare,Health / Wellness,Physiocare,,,,,,Campus signboard,Coordinate pending,Signboard #48

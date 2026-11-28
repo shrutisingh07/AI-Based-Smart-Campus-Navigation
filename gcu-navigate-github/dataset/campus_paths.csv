@@ -1,0 +1,53 @@
+Path_ID,From_Location_ID,From_Location_Name,To_Location_ID,To_Location_Name,Distance_m,Path_Type,Bidirectional,Accessible,Estimated_Walking_Time_min,Survey_Status,Notes
+PATH001,GCU023,Front Office,GCU024,Incubation Centre,,Walkway,True,True,,Pending,Front Office to Incubation Centre — candidate link awaiting field survey
+PATH002,GCU024,Incubation Centre,GCU020,Fashion Design Laboratory,,Walkway,True,True,,Pending,Incubation Centre to Fashion Design Laboratory — candidate link awaiting field survey
+PATH003,GCU023,Front Office,GCU025,Central Research Laboratory,,Walkway,True,True,,Pending,Front Office to Central Research Laboratory — candidate link awaiting field survey
+PATH004,GCU023,Front Office,GCU015,Office of the Controller of Examination,,Walkway,True,True,,Pending,Front Office to Office of the Controller of Examination — candidate link awaiting field survey
+PATH005,GCU015,Office of the Controller of Examination,GCU014,Chemistry Laboratory,,Corridor,True,True,,Pending,Controller of Examination to Chemistry Laboratory — candidate link awaiting field survey
+PATH006,GCU015,Office of the Controller of Examination,GCU019,BHM - Boys Washroom,,Corridor,True,True,,Pending,Controller of Examination to BHM Boys Washroom (4th fl) — candidate link awaiting field survey
+PATH007,GCU025,Central Research Laboratory,GCU028,Biotechnology Laboratory,,Corridor,True,True,,Pending,Central Research Laboratory to Biotechnology Laboratory — candidate link awaiting field survey
+PATH008,GCU028,Biotechnology Laboratory,GCU029,Girls & Boys Washroom - Campus,,Corridor,True,True,,Pending,Biotechnology Laboratory to Girls & Boys Washroom — candidate link awaiting field survey
+PATH009,GCU028,Biotechnology Laboratory,GCU031,Genetics Laboratory (UG),,Corridor,True,True,,Pending,Biotechnology Laboratory to Genetics Laboratory (UG) — candidate link awaiting field survey
+PATH010,GCU031,Genetics Laboratory (UG),GCU034,Infirmary / Girls Washroom,,Corridor,True,True,,Pending,Genetics Laboratory to Infirmary / Girls Washroom — candidate link awaiting field survey
+PATH011,GCU034,Infirmary / Girls Washroom,GCU035,NCC & NSS Office,,Corridor,True,True,,Pending,Shared PG Block pin: Infirmary / Girls Washroom to NCC & NSS Office
+PATH012,GCU035,NCC & NSS Office,GCU036,NCC Unit Office,,Corridor,True,True,,Pending,Shared PG Block pin: NCC & NSS Office to NCC Unit Office
+PATH013,GCU035,NCC & NSS Office,GCU037,NSS Unit Office,,Corridor,True,True,,Pending,Shared PG Block pin: NCC & NSS Office to NSS Unit Office
+PATH014,GCU023,Front Office,GCU011,ATM & Federal Bank Branch,,Walkway,True,True,,Pending,Front Office to ATM & Federal Bank Branch — candidate link awaiting field survey
+PATH015,GCU011,ATM & Federal Bank Branch,GCU012,Garden Glam,,Walkway,True,True,,Pending,Shared pin: ATM & Federal Bank Branch to Garden Glam
+PATH016,GCU011,ATM & Federal Bank Branch,GCU009,Department of Life Science,,Walkway,True,True,,Pending,ATM & Federal Bank Branch to Department of Life Science — candidate link awaiting field survey
+PATH017,GCU009,Department of Life Science,GCU007,Gents Washroom - Campus,,Walkway,True,True,,Pending,Department of Life Science to Gents Washroom - Campus — candidate link awaiting field survey
+PATH018,GCU007,Gents Washroom - Campus,GCU022,Library,,Walkway,True,True,,Pending,Gents Washroom to Library — candidate link awaiting field survey
+PATH019,GCU023,Front Office,GCU022,Library,,Walkway,True,True,,Pending,Front Office to Library — candidate link awaiting field survey
+PATH020,GCU022,Library,GCU010,IT Department,,Walkway,True,True,,Pending,Library to IT Department — candidate link awaiting field survey
+PATH021,GCU022,Library,GCU021,Girls Washroom - Campus,,Walkway,True,True,,Pending,Library to Girls Washroom - Campus — candidate link awaiting field survey
+PATH022,GCU022,Library,GCU032,GCU Incubation Centre Testing Laboratory,,Walkway,True,True,,Pending,Library to GCU Incubation Centre Testing Laboratory — candidate link awaiting field survey
+PATH023,GCU021,Girls Washroom - Campus,GCU008,Crystal Block,,Walkway,True,True,,Pending,Girls Washroom - Campus to Crystal Block — candidate link awaiting field survey
+PATH024,GCU010,IT Department,GCU008,Crystal Block,,Walkway,True,True,,Pending,IT Department to Crystal Block — candidate link awaiting field survey
+PATH025,GCU008,Crystal Block,GCU006,Career Guide & Placement Office - Engineering,,Corridor,True,True,,Pending,Crystal Block to Career Guide & Placement Office - Engineering — candidate link awaiting field survey
+PATH026,GCU008,Crystal Block,GCU004,Computer Science Department,,Corridor,True,True,,Pending,Crystal Block to Computer Science Department — candidate link awaiting field survey
+PATH027,GCU004,Computer Science Department,GCU005,Girls Washroom - Computer Science Area,,Corridor,True,True,,Pending,Shared pin: Computer Science Department to Girls Washroom - CS Area
+PATH028,GCU006,Career Guide & Placement Office - Engineering,GCU003,Coursera Laboratory,,Walkway,True,True,,Pending,Placement Office to Coursera Laboratory — candidate link awaiting field survey
+PATH029,GCU003,Coursera Laboratory,GCU002,Open Air Auditorium,,Walkway,True,True,,Pending,Coursera Laboratory to Open Air Auditorium — candidate link awaiting field survey
+PATH030,GCU002,Open Air Auditorium,GCU001,Auditorium,,Walkway,True,True,,Pending,Open Air Auditorium to Auditorium — candidate link awaiting field survey
+PATH031,GCU008,Crystal Block,GCU001,Auditorium,,Walkway,True,True,,Pending,Crystal Block to Auditorium — candidate link awaiting field survey
+PATH032,GCU008,Crystal Block,GCU013,Department of Physical Education,,Walkway,True,True,,Pending,Crystal Block to Department of Physical Education — candidate link awaiting field survey
+PATH033,GCU013,Department of Physical Education,GCU018,Futsal Ground,,Walkway,True,True,,Pending,Department of Physical Education to Futsal Ground — candidate link awaiting field survey
+PATH034,GCU018,Futsal Ground,GCU016,West Block - Girls & Boys Washroom,,Walkway,True,True,,Pending,Futsal Ground to West Block - Girls & Boys Washroom — candidate link awaiting field survey
+PATH035,GCU016,West Block - Girls & Boys Washroom,GCU017,West Block,,Corridor,True,True,,Pending,West Block Washroom to West Block — candidate link awaiting field survey
+PATH036,GCU017,West Block,GCU026,West Block - 2nd Floor,,Stairs,True,False,,Pending,West Block to West Block - 2nd Floor (stairs) — candidate link awaiting field survey
+PATH037,GCU017,West Block,GCU027,Basketball Court,,Walkway,True,True,,Pending,West Block to Basketball Court — candidate link awaiting field survey
+PATH038,GCU026,West Block - 2nd Floor,GCU030,Exercise Laboratory,,Corridor,True,True,,Pending,West Block 2nd Floor to Exercise Laboratory — candidate link awaiting field survey
+PATH039,GCU027,Basketball Court,GCU033,Commerce Department,,Walkway,True,True,,Pending,Basketball Court to Commerce Department (West Block) — candidate link awaiting field survey
+PATH040,GCU033,Commerce Department,GCU041,Campus Hostel - A,,Walkway,True,True,,Pending,Commerce Department to Campus Hostel - A — candidate link awaiting field survey
+PATH041,GCU018,Futsal Ground,GCU044,Food Court,,Walkway,True,True,,Pending,Futsal Ground to Food Court — candidate link awaiting field survey
+PATH042,GCU041,Campus Hostel - A,GCU044,Food Court,,Walkway,True,True,,Pending,Campus Hostel - A to Food Court — candidate link awaiting field survey
+PATH043,GCU044,Food Court,GCU045,Yellow House,,Walkway,True,True,,Pending,Shared pin: Food Court to Yellow House
+PATH044,GCU044,Food Court,GCU046,PG Block,,Walkway,True,True,,Pending,Food Court to PG Block — candidate link awaiting field survey
+PATH045,GCU046,PG Block,GCU042,BHM Block,,Walkway,True,True,,Pending,PG Block to BHM Block — candidate link awaiting field survey
+PATH046,GCU022,Library,GCU042,BHM Block,,Walkway,True,True,,Pending,Library to BHM Block — candidate link awaiting field survey
+PATH047,GCU032,GCU Incubation Centre Testing Laboratory,GCU039,Green House,,Walkway,True,True,,Pending,Incubation Centre Testing Lab to Green House — candidate link awaiting field survey
+PATH048,GCU039,Green House,GCU042,BHM Block,,Walkway,True,True,,Pending,Green House to BHM Block — candidate link awaiting field survey
+PATH049,GCU042,BHM Block,GCU043,BHM - Girls Washroom,,Corridor,True,True,,Pending,BHM Block to BHM - Girls Washroom (1st floor) — candidate link awaiting field survey
+PATH050,GCU042,BHM Block,GCU038,BHM - Boys Washroom,,Corridor,True,True,,Pending,BHM Block to BHM - Boys Washroom (2nd floor) — candidate link awaiting field survey
+PATH051,GCU038,BHM - Boys Washroom,GCU040,BHM - Girls Washroom,,Corridor,True,True,,Pending,BHM Boys Washroom (2nd fl) to BHM - Girls Washroom (3rd fl) — candidate link awaiting field survey
+PATH052,GCU031,Genetics Laboratory (UG),GCU042,BHM Block,,Walkway,True,True,,Pending,Genetics Lab (PG Block) to BHM Block — candidate link awaiting field survey
